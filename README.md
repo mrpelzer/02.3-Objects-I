@@ -10,7 +10,8 @@ In this review, you will practice **reading object data**, **creating new object
 
 ---
 
-*Use the demo as a reference*
+![Sample](src/img/result.png "Sample")
+*Use the preview as a reference*
 
 
 ## 📋 Instructions
@@ -91,16 +92,16 @@ Create an object for **your own hero, character, artist, or public figure**.
 
 Your JavaScript file must include:
 
-- At least one **object**
-- At least one **iterator** (`for`, `forEach`, or `map`)
-- Console output that matches the required formatting
+- At least 3 **object**
+- At least 1 **iterator** (`for`, `forEach`)
+- HTML matches the required formatting
 
 ---
 
 ## ⭐ Challenge
 
 - Merge the **two created objects** into a single array
-- Use **one loop** to display all properties for both objects in the console
+- Use **one iterator** to display all properties for both objects in the console
 
 ---
 
