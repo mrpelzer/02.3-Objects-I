@@ -34,11 +34,18 @@ Year Born: ##
 ---
 
 #### c. Display Education
+
 Print each college attended using the following format:
 
 First College: St. John ...
 
 Second College: Stanford ...
+
+---
+
+#### d. Create Link to Wikipedia
+
+- Update the button link with the wiki property.
 
 ---
 
@@ -56,6 +63,14 @@ Create a new object with the following properties:
   - Wharton School of the University of Pennsylvania
 
 📌 Display all the properties to the HTML using the **same formatting** in HTML Profil 2 as in Step 1.
+
+---
+
+#### d. Create Link to Wikipedia
+
+- Find Elon Musk Wikipedia profile
+
+- Update the button link with the wiki property.
 
 ---
 
